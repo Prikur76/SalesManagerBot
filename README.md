@@ -44,8 +44,8 @@ SalesManagerBot/
 
 1. **Клонируйте репозиторий:**
 ```bash
-git clone https://github.com/Prikur76/sales-helper-bot.git
-cd sales-helper-bot
+git clone https://github.com/Prikur76/SalesManagerBot.git
+cd SalesManagerBot
 
 ```
 
